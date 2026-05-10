@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet Tribes · 互联网部落 — Twelve digital tribes, mapped</title>
+
+<meta name="description" content="Internet Tribes maps twelve recognisable digital subcultures — their aesthetic, ideology, ecosystem, and which other tribes they ally with or repel. Includes a six-question tribe locator.">
+<meta name="keywords" content="internet subcultures, digital tribes, online identity, aesthetic, ideology, ecosystem, post-tumblr, AI, 互联网部落, 网络亚文化">
+<meta name="author" content="Gewenbo">
+<link rel="canonical" href="https://internet-tribes.psyverse.fun/">
+<link rel="alternate" hreflang="en" href="https://internet-tribes.psyverse.fun/">
+<link rel="alternate" hreflang="zh-CN" href="https://internet-tribes.psyverse.fun/">
+<link rel="alternate" hreflang="x-default" href="https://internet-tribes.psyverse.fun/">
+<meta property="og:title" content="Internet Tribes — Twelve digital tribes, mapped">
+<meta property="og:description" content="Twelve subcultures, one tribe locator, one affinity-and-antagonism network.">
+<meta property="og:url" content="https://internet-tribes.psyverse.fun/">
+<meta property="og:site_name" content="Psyverse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Internet Tribes">
+<meta name="twitter:description" content="Twelve digital tribes, mapped.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5fdcff">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f1320'/><circle cx='10' cy='12' r='3' fill='%235fdcff'/><circle cx='22' cy='10' r='2.5' fill='%23ff5fbf'/><circle cx='18' cy='22' r='3.5' fill='%23a87aff'/><circle cx='8' cy='22' r='2' fill='%23ffb04d'/><line x1='10' y1='12' x2='18' y2='22' stroke='%235fdcff' stroke-width='0.6' opacity='0.6'/><line x1='22' y1='10' x2='18' y2='22' stroke='%23ff5fbf' stroke-width='0.6' opacity='0.6'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">
+        <span lang="en">Internet Tribes</span>
+        <span lang="zh">互联网部落</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#tribes"><span lang="en">Tribes</span><span lang="zh">部落</span></a>
+      <a href="#network"><span lang="en">Network</span><span lang="zh">网络</span></a>
+      <a href="#locator"><span lang="en">Locator</span><span lang="zh">定位器</span></a>
+      <a href="#vibes"><span lang="en">Vibes</span><span lang="zh">氛围史</span></a>
+      <a href="#read"><span lang="en">Reader</span><span lang="zh">读取</span></a>
+    </div>
+    <div class="nav-ctrl">
+      <button class="btn" id="lang-btn">EN</button>
+      <button class="btn" id="theme-btn">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span lang="en">Subcultures · Twelve Tribes · One Network</span><span lang="zh">亚文化 · 十二部落 · 一张网络</span></div>
+      <h1 class="display">
+        <span lang="en">The internet didn't homogenize culture. It <em>fractured it into tribes</em> with their own grammar, dress, and enemies.</span>
+        <span lang="zh">互联网没有让文化同质化，它将其<em>碎片化为部落</em>——每个都有自己的语法、衣冠与敌人。</span>
+      </h1>
+      <p class="lede">
+        <span lang="en">Twelve recognisable digital tribes — each defined by an aesthetic register, an ideological cluster, and a platform ecosystem. Most adults belong to one primary and adjacent to two others. Internet Tribes maps the twelve, draws the affinity-and-antagonism network between them, and locates you with six questions.</span>
+        <span lang="zh">十二种可辨识的数字部落——每一个由一种美学语域、一个意识形态簇与一个平台生态共同定义。多数成年人主要属于一个、邻近另两个。互联网部落映射这十二个，绘出它们之间的亲和与对抗网络，并以六题为你定位。</span>
+      </p>
+      <div class="tags">
+        <span class="tag">aesthetic identity</span>
+        <span class="tag">ideological clusters</span>
+        <span class="tag">tribe locator</span>
+        <span class="tag">EN · 中文</span>
+      </div>
+    </div>
+    <div class="tribe-viz" id="tribe-viz"></div>
+  </div>
+</header>
+
+<section id="tribes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T1 · Twelve Internet Tribes</div>
+      <h2><span lang="en">Twelve recognisable subcultures. <em>You are probably in one and adjacent to two.</em></span><span lang="zh">十二种可辨识的亚文化。<em>你大概在其中一个、邻近另两个。</em></span></h2>
+      <p class="sec-lede"><span lang="en">Each card pairs the tribe's aesthetic register with its ideological cluster and the platform ecosystem where its grammar is fluent. The descriptions are deliberately concise — caricature is the cost of legibility, and we err on the side of legibility while flagging it.</span><span lang="zh">每张卡片把部落的美学语域与其意识形态簇、其语法流利的平台生态配对。描述刻意简洁——漫画化是可读性的代价，我们在可读性一侧出错，并明示这一点。</span></p>
+    </div>
+    <div class="grid c4" id="tribes-grid"></div>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T2 · Tribe Network</div>
+      <h2><span lang="en">Affinity in green. <em>Antagonism in red.</em> Indifference is the white space.</span><span lang="zh">亲和绿。<em>对抗红。</em>冷漠是空白。</span></h2>
+      <p class="sec-lede"><span lang="en">Edges are drawn from observable platform behaviour: shared follows, quote-tweet patterns, mutual blocks, repost rates. The map is a snapshot, not a fixed truth — affinities mutate quarterly, antagonisms decay annually.</span><span lang="zh">边由可观察的平台行为绘出：共同关注、引用转推模式、相互拉黑、转发率。地图是快照，不是固定真相——亲和按季度变异，对抗按年衰减。</span></p>
+    </div>
+    <div class="network-wrap">
+      <svg id="network-svg" viewBox="0 0 720 480"></svg>
+    </div>
+  </div>
+</section>
+
+<section id="locator">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T3 · Tribe Locator</div>
+      <h2><span lang="en">Six questions. <em>One assignment with a confidence value.</em></span><span lang="zh">六个问题。<em>一次带置信值的归属。</em></span></h2>
+      <p class="sec-lede"><span lang="en">A toy classifier, not a clinical instrument. The questions are intentionally pointed — the cost of being mildly unflattering is borne by accuracy. The output names a primary tribe and one adjacent tribe with which you have measurable overlap.</span><span lang="zh">一个玩具分类器，不是临床仪器。问题刻意尖锐——略不奉承的代价由准确性承担。输出会命名一个主部落与一个你有可测量重叠的邻近部落。</span></p>
+    </div>
+    <div class="locator" id="locator"></div>
+  </div>
+</section>
+
+<section id="vibes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T4 · Vibe Shifts (2010–2026)</div>
+      <h2><span lang="en">Sixteen years, ten vibe shifts. <em>The sequence is not coincidence.</em></span><span lang="zh">十六年，十次氛围位移。<em>顺序不是巧合。</em></span></h2>
+      <p class="sec-lede"><span lang="en">Vibes are the running aesthetic dominant of online culture. They shift roughly every 18–24 months and tend to follow a predictable cycle: after one vibe peaks, the contrarian inverse vibe consolidates within two seasons.</span><span lang="zh">氛围是在线文化运转中的美学主导。它们大约每 18–24 个月移动一次，并倾向于遵循可预测的循环：某种氛围达峰后，反向逆氛围会在两季内巩固。</span></p>
+    </div>
+    <div class="vibes-track" id="vibes-track"></div>
+  </div>
+</section>
+
+<section id="read">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T5 · Tribe Reader</div>
+      <h2><span lang="en">Five canned probes plus a free-text fallback.</span><span lang="zh">五个预设探针 + 自由文本回退。</span></h2>
+      <p class="sec-lede"><span lang="en">Each probe handles one well-defined question about tribal identity. The free-text mode runs a heuristic over your input.</span><span lang="zh">每个探针处理一个关于部落身份的、定义明确的问题。自由文本模式对输入运行启发式。</span></p>
+    </div>
+    <div class="mirror-wrap">
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="mirror-input">
+        <textarea id="mirror-input" placeholder="e.g. 'I follow people from three tribes and I don't know which one I belong to.'"></textarea>
+        <button id="mirror-go"><span lang="en">Read</span><span lang="zh">读取</span></button>
+      </div>
+      <div class="mirror-out" id="mirror-out"></div>
+    </div>
+  </div>
+</section>
+
+<section id="rails">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">T6 · Guardrails</div>
+      <h2><span lang="en">What this map refuses to pretend.</span><span lang="zh">本地图拒绝伪装的事。</span></h2>
+    </div>
+    <div class="rails">
+      <h3><span lang="en">Five things Internet Tribes will not do.</span><span lang="zh">互联网部落不会做的五件事。</span></h3>
+      <ul>
+        <li><span lang="en"><strong>No tribal essentialism.</strong> Tribes are descriptive clusters, not essential categories. Most adults migrate across two or three tribes per decade as the platform field changes.</span><span lang="zh"><strong>不做部落本质论。</strong>部落是描述性簇，不是本质类别。多数成年人在十年里随平台场变化跨越两到三个部落迁徙。</span></li>
+        <li><span lang="en"><strong>No tribal warfare amplification.</strong> The antagonism edges in the network are descriptive of observable platform behaviour. They are not endorsements; we will not produce "how to dunk on tribe X" content.</span><span lang="zh"><strong>不做部落战争放大。</strong>网络中的对抗边描述的是可观察的平台行为，不是背书；我们不生产"如何嘲讽 X 部落"的内容。</span></li>
+        <li><span lang="en"><strong>No purity tests.</strong> The locator returns a primary tribe and one adjacent tribe — never a single one. Adjacency is the point: most internet identity is a coordinate in a small neighbourhood, not a category.</span><span lang="zh"><strong>不做纯度测试。</strong>定位器返回一个主部落与一个邻近部落——绝不只一个。邻近本身就是要点：多数互联网身份是某个小邻域内的坐标，不是范畴。</span></li>
+        <li><span lang="en"><strong>No "the internet ruined culture" framing.</strong> The map also refuses the inverse "the internet emancipated culture." Both are stories. The data is messier and more local.</span><span lang="zh"><strong>不做"互联网毁了文化"框架。</strong>地图同时拒绝其反向："互联网解放了文化"。两者都是故事；数据更乱、更本地。</span></li>
+        <li><span lang="en"><strong>No infinite-AI-generation slop.</strong> Twelve curated tribes plus five canned probes plus one heuristic fallback is better discipline than infinitely generated tribe-takes that decay within months.</span><span lang="zh"><strong>不做无限 AI 生成的污水。</strong>十二个精选部落加五个预设探针加一个启发式回退，比数月内就过期的、无穷生成的"部落锐评"是更好的纪律。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <span lang="en">Internet Tribes · part of the </span>
+    <span lang="zh">互联网部落 · </span>
+    <a href="https://psyverse.fun">Psyverse</a>
+    <span lang="en"> portfolio by </span>
+    <span lang="zh"> 投资组合的一部分 · 作者：</span>
+    <a href="https://psyverse.fun">Gewenbo</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
